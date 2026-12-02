@@ -957,3 +957,4 @@ date,country,growth_score,inflation_score,liquidity_score,regime_raw,regime,regi
 2026-08-01,us,0.593078378012748,-0.27483941753270874,-0.10159080344396733,goldilocks,goldilocks,medium,Regime is based on growth and inflation scores with sufficient distance from neutral.,neutral
 2026-09-01,us,0.4541198346601166,-0.1866023926891344,-0.2836910961260593,goldilocks,goldilocks,low,Regime sits near the neutral boundary and should be read with caution.,neutral
 2026-10-01,us,0.45368221613167165,-0.06106177050954685,-0.31702052234937816,goldilocks,goldilocks,low,Regime sits near the neutral boundary and should be read with caution.,neutral
+2026-11-01,us,0.45324586081597446,-0.14640248146180485,-0.21211666128630233,goldilocks,goldilocks,low,Regime sits near the neutral boundary and should be read with caution.,neutral

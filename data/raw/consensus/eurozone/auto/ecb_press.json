@@ -2,6 +2,41 @@
   {
     "source_name": "ECB",
     "source_type": "official",
+    "date": "2026-12-02",
+    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+    "body": "Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+  },
+  {
+    "source_name": "ECB",
+    "source_type": "official",
+    "date": "2026-12-02",
+    "title": "Philip R. Lane: Interview with Die Zeit",
+    "body": "Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
+  },
+  {
+    "source_name": "ECB",
+    "source_type": "official",
+    "date": "2026-12-02",
+    "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+    "body": "Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+  },
+  {
+    "source_name": "ECB",
+    "source_type": "official",
+    "date": "2026-12-02",
+    "title": "ECB publishes new digital euro progress report",
+    "body": "Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+  },
+  {
+    "source_name": "ECB",
+    "source_type": "official",
+    "date": "2026-12-02",
+    "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+    "body": "Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+  },
+  {
+    "source_name": "ECB",
+    "source_type": "official",
     "date": "2026-12-01",
     "title": "Piero Cipollone: Interview with The Banker",
     "body": "Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
@@ -47,40 +82,5 @@
     "date": "2026-11-26",
     "title": "Meeting of 28-29 October 2026",
     "body": "Source URL: https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
-  },
-  {
-    "source_name": "ECB",
-    "source_type": "official",
-    "date": "2026-11-25",
-    "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-    "body": "Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html"
-  },
-  {
-    "source_name": "ECB",
-    "source_type": "official",
-    "date": "2026-11-25",
-    "title": "Card payments edge past cash in shops; euro area consumers want both",
-    "body": "Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html"
-  },
-  {
-    "source_name": "ECB",
-    "source_type": "official",
-    "date": "2026-11-24",
-    "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-    "body": "Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html"
-  },
-  {
-    "source_name": "ECB",
-    "source_type": "official",
-    "date": "2026-11-23",
-    "title": "Philip R. Lane: Climate change and monetary policy",
-    "body": "Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf"
-  },
-  {
-    "source_name": "ECB",
-    "source_type": "official",
-    "date": "2026-11-23",
-    "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-    "body": "Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html"
   }
 ]
