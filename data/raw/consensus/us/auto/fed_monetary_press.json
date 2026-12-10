@@ -2,6 +2,20 @@
   {
     "source_name": "Federal Reserve",
     "source_type": "official",
+    "date": "2026-12-09",
+    "title": "Federal Reserve issues FOMC statement",
+    "body": "Federal Reserve issues FOMC statement\n\nSource URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  {
+    "source_name": "Federal Reserve",
+    "source_type": "official",
+    "date": "2026-12-09",
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "body": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting\n\nSource URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+  },
+  {
+    "source_name": "Federal Reserve",
+    "source_type": "official",
     "date": "2026-11-24",
     "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
     "body": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026\n\nSource URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
@@ -54,19 +68,5 @@
     "date": "2026-09-16",
     "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
     "body": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting\n\nSource URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm"
-  },
-  {
-    "source_name": "Federal Reserve",
-    "source_type": "official",
-    "date": "2026-08-25",
-    "title": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026",
-    "body": "Minutes of the Board's discount rate meetings on July 20 and July 29, 2026\n\nSource URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260825a.htm"
-  },
-  {
-    "source_name": "Federal Reserve",
-    "source_type": "official",
-    "date": "2026-08-19",
-    "title": "Minutes of the Federal Open Market Committee, July 28â29, 2026",
-    "body": "Minutes of the Federal Open Market Committee, July 28â29, 2026\n\nSource URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260819a.htm"
   }
 ]
