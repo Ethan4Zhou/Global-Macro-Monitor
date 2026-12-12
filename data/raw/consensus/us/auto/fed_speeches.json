@@ -2,6 +2,13 @@
   {
     "source_name": "Federal Reserve",
     "source_type": "official",
+    "date": "2026-12-11",
+    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+    "body": "Speech At the New York Association for Business Economics, New York, New York\n\nSource URL: https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm"
+  },
+  {
+    "source_name": "Federal Reserve",
+    "source_type": "official",
     "date": "2026-11-25",
     "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
     "body": "Speech At the ASBAâBCBSâFSI High-Level Meeting for the Americas on Banking Supervision, Brasília, Brazil (via pre-recorded video)\n\nSource URL: https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
@@ -75,12 +82,5 @@
     "date": "2026-11-10",
     "title": "Bowman, The U.S. Economy and Considerations for Monetary Policy",
     "body": "Speech At the C. Peter McColough Series on International Economics Council on Foreign Relations, Washington, D.C.\n\nSource URL: https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm"
-  },
-  {
-    "source_name": "Federal Reserve",
-    "source_type": "official",
-    "date": "2026-11-10",
-    "title": "Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism",
-    "body": "Speech At the Bank of England Watchers Conference Kingâs Business School and Money, Macro and Finance Society, London, United Kingdom\n\nSource URL: https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm"
   }
 ]
