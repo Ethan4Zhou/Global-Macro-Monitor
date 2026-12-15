@@ -1,7 +1,7 @@
 region,source_name,source_type,date,title,body,note_id,ingestion_timestamp
-china,IMF,institution,2026-02-18,IMF Executive Board Concludes 2025 Article IV Consultation with China,"The IMF described China's economy as resilient in 2025 because exports and policy stimulus held growth near target, but it also emphasized that private domestic demand remained weak and deflationary pressures persisted. The release pointed to slower growth in 2026, muted inflation, and downside risks tied to property weakness and elevated debt. It argued that more expansionary macro support, including further monetary easing, may still be needed while China rebalances toward consumption-led growth.",236eb0de88b2464b,2026-12-14 14:44:18.623948+00:00
-china,Associated Press,media,2026-03-06,China sets a lower economic growth target of 4.5% to 5% for 2026 as challenges loom,"Public reporting around the annual government work report stressed that China lowered its growth target range for 2026 and acknowledged ongoing domestic challenges, especially weak consumption and a fragile property backdrop. The narrative emphasized slower but still positive growth, subdued inflation pressure, and a policy stance that remains supportive as officials try to stabilize expectations and boost domestic demand.",2f8c52ec0db6466d,2026-12-14 14:44:18.623703+00:00
-china,Wall Street Journal,media,2026-03-16,China's Economy Off to Steady Start in 2026 Amid Lowered Expectations,"The public market narrative highlighted a steady start to 2026, with industrial output and investment holding up, but it also stressed that the property sector remained weak and consumer sentiment was still soft. The overall tone was that growth is resilient rather than booming, inflation is still subdued, and policymakers are leaning toward continued support instead of a restrictive stance.",33498c05b2fcb697,2026-12-14 14:44:18.624198+00:00
+china,IMF,institution,2026-02-18,IMF Executive Board Concludes 2025 Article IV Consultation with China,"The IMF described China's economy as resilient in 2025 because exports and policy stimulus held growth near target, but it also emphasized that private domestic demand remained weak and deflationary pressures persisted. The release pointed to slower growth in 2026, muted inflation, and downside risks tied to property weakness and elevated debt. It argued that more expansionary macro support, including further monetary easing, may still be needed while China rebalances toward consumption-led growth.",236eb0de88b2464b,2026-12-15 19:46:14.993628+00:00
+china,Associated Press,media,2026-03-06,China sets a lower economic growth target of 4.5% to 5% for 2026 as challenges loom,"Public reporting around the annual government work report stressed that China lowered its growth target range for 2026 and acknowledged ongoing domestic challenges, especially weak consumption and a fragile property backdrop. The narrative emphasized slower but still positive growth, subdued inflation pressure, and a policy stance that remains supportive as officials try to stabilize expectations and boost domestic demand.",2f8c52ec0db6466d,2026-12-15 19:46:14.993256+00:00
+china,Wall Street Journal,media,2026-03-16,China's Economy Off to Steady Start in 2026 Amid Lowered Expectations,"The public market narrative highlighted a steady start to 2026, with industrial output and investment holding up, but it also stressed that the property sector remained weak and consumer sentiment was still soft. The overall tone was that growth is resilient rather than booming, inflation is still subdued, and policymakers are leaning toward continued support instead of a restrictive stance.",33498c05b2fcb697,2026-12-15 19:46:14.993940+00:00
 china,BIS,institution,2026-03-25,Pan Gongsheng: China's high-quality development and global economic rebalancing,"Keynote speech by Mr Pan Gongsheng, Governor of the People's Bank of China, at the 2026 China Development Forum, Beijing, 22 March 2026.
 
 Source URL: https://www.bis.org/review/r260324a.htm",1b840964ccdfae86,2026-04-09 03:37:10.236376+00:00
@@ -570,12 +570,12 @@ eurozone,BIS,institution,2026-10-26,Shackleton’s lesson - we still have a choi
 Source URL: https://www.bis.org/speeches/20261026-shackletons-lesson-we-still-have-choice",1d3ae3cbe3f7eec5,2026-11-10 07:39:34.954102+00:00
 eurozone,ECB,official,2026-10-26,Frank Elderson: Taking action for nature – investing in economic resilience and prosperity,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261026~d903d7ad85.en.html,929a954e56584a8c,2026-11-05 07:12:13.822804+00:00
 eurozone,ECB,official,2026-10-26,Survey on the Access to Finance of Enterprises: lending conditions tightened,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261026~bde7b6d11a.en.html,f704cdd81d55c013,2026-11-05 07:12:13.822584+00:00
-eurozone,ECB,official,2026-10-27,Monetary developments in the euro area: September 2026,Source URL: https://www.ecb.europa.eu//press/stats/md/html/ecb.md2609~dd1bf1b2e4.en.html,026fb722cd408994,2026-12-14 14:44:12.402359+00:00
+eurozone,ECB,official,2026-10-27,Monetary developments in the euro area: September 2026,Source URL: https://www.ecb.europa.eu//press/stats/md/html/ecb.md2609~dd1bf1b2e4.en.html,026fb722cd408994,2026-12-15 19:46:12.051661+00:00
 eurozone,BIS,institution,2026-10-27,Keeping European supervision on track,"Keynote speech by Mr Steven Maijoor, Executive Board Member and Chair of Supervision of De Nederlandsche Bank, at the Data Amplified conference, The Hague, 27 October 2026.
 
 Source URL: https://www.bis.org/speeches/20261027-keeping-european-supervision-track",60ed1e3996789215,2026-11-11 06:58:15.839265+00:00
 eurozone,ECB,official,2026-10-27,October 2026 euro area bank lending survey,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261027~506ef03145.en.html,a62163e5cd3fa118,2026-11-06 07:11:47.878014+00:00
-eurozone,ECB,official,2026-10-28,Euro area economic and financial developments by institutional sector: second quarter of 2026,Source URL: https://www.ecb.europa.eu//press/stats/ffi/html/ecb.eaefd_full2026q2~b2bd701420.en.html,137f6cc271b89d0d,2026-12-14 14:44:12.402186+00:00
+eurozone,ECB,official,2026-10-28,Euro area economic and financial developments by institutional sector: second quarter of 2026,Source URL: https://www.ecb.europa.eu//press/stats/ffi/html/ecb.eaefd_full2026q2~b2bd701420.en.html,137f6cc271b89d0d,2026-12-15 19:46:12.051441+00:00
 eurozone,ECB,official,2026-10-29,Monetary policy decisions,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html,43770e292b2fcb46,2026-11-10 07:39:34.956322+00:00
 eurozone,ECB,official,2026-10-29,"Piero Cipollone: Next-day securities settlement, tokenisation and the transformation of Europe’s financial infrastructure",Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261029~e9b57c3495.en.html,691b76054249fcec,2026-11-13 07:05:06.317924+00:00
 eurozone,ECB,official,2026-10-29,ECB President Lagarde to step down on 7 February 2027,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261029~abbb6dc64b.en.html,983df1ddfaf5f1aa,2026-11-07 06:24:58.642143+00:00
@@ -587,7 +587,7 @@ eurozone,BIS,institution,2026-11-02,"Capital needs AI, and AI needs capital - Eu
 
 Source URL: https://www.bis.org/speeches/20261102-capital-needs-ai-and-ai-needs-capital-europes-opportunity-more-growth",692ebc904aad3fb2,2026-11-19 07:47:25.498809+00:00
 eurozone,ECB,official,2026-11-02,"Boris Vujčić: Integrated, open and resilient: Europe’s strengths in a fragmenting world",Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp.261102~70003226e9.en.html,9845e8f614541244,2026-11-18 07:51:33.684207+00:00
-eurozone,ECB,official,2026-11-02,Euro area bank interest rate statistics: September 2026,Source URL: https://www.ecb.europa.eu//press/stats/mfi/html/ecb.mir2611~2502265512.en.html,a655c8c42d2ad0ce,2026-12-14 14:44:12.402006+00:00
+eurozone,ECB,official,2026-11-02,Euro area bank interest rate statistics: September 2026,Source URL: https://www.ecb.europa.eu//press/stats/mfi/html/ecb.mir2611~2502265512.en.html,a655c8c42d2ad0ce,2026-12-15 19:46:12.051202+00:00
 eurozone,BIS,institution,2026-11-03,"Marking our tenth anniversary - one conviction, two principles and three challenges","Speech by Mr Emmanuel Moulin, Governor of the Bank of France, at the Prudential Supervision and Resolution Authority (ACPR)-Financial Markets Authority(AMF) Fintech Forum, Paris, 2 October 2026.
 
 Source URL: https://www.bis.org/speeches/20261103-marking-our-tenth-anniversary-one-conviction-two-principles-and-three-challenges",3e108191da9ed5d1,2026-11-25 09:00:51.579397+00:00
@@ -631,7 +631,7 @@ eurozone,ECB,official,2026-11-18,Boris Vujčić: Financial Stability Review - No
 eurozone,BIS,institution,2026-11-19,The Deutsche Bundesbank's 2026 Financial Stability Review,"Introductory statement by Mr Michael Theurer, Member of the Executive Board of the Deutsche Bundesbank, at the press conference on the publication of the Deutsche Bundesbank's 2026 Financial Stability Review, Frankfurt am Main, 12 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261119-deutsche-bundesbanks-2026-financial-stability-review",263d62acbfbea211,2026-12-10 14:45:23.528430+00:00
-eurozone,ECB,official,2026-11-19,Euro area monthly balance of payments: September 2026,Source URL: https://www.ecb.europa.eu//press/stats/bop/2026/html/ecb.bp261119~9319ec6fea.en.html,7d36c5fa5ff8725f,2026-12-14 14:44:12.401841+00:00
+eurozone,ECB,official,2026-11-19,Euro area monthly balance of payments: September 2026,Source URL: https://www.ecb.europa.eu//press/stats/bop/2026/html/ecb.bp261119~9319ec6fea.en.html,7d36c5fa5ff8725f,2026-12-15 19:46:12.050986+00:00
 eurozone,BIS,institution,2026-11-19,Navigating new economic realities - Europe’s outlook in a changing global landscape,"Keynote speech by Dr Joachim Nagel, President of the Deutsche Bundesbank, at the 79th Siemens Bankers Conference, Munich, 13 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261119-navigating-new-economic-realities-europes-outlook-changing-global-landscape",b0da6ce91357bcf6,2026-12-10 14:45:23.528565+00:00
@@ -641,9 +641,9 @@ eurozone,ECB,official,2026-11-23,Philip R. Lane: Climate change and monetary pol
 eurozone,ECB,official,2026-11-24,Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html,d6bedf088399bf82,2026-12-01 16:28:38.513392+00:00
 eurozone,ECB,official,2026-11-25,ECB and Sveriges Riksbank conclude agreement for Sweden to join T2,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html,015126d3756cde85,2026-12-01 16:28:38.513014+00:00
 eurozone,ECB,official,2026-11-25,Card payments edge past cash in shops; euro area consumers want both,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html,84919751fb0b7a91,2026-12-01 16:28:38.513190+00:00
-eurozone,ECB,official,2026-11-26,Meeting of 28-29 October 2026,Source URL: https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html,027b668855bcafe9,2026-12-14 14:44:12.401332+00:00
-eurozone,ECB,official,2026-11-26,Climate change indicators: November 2026,Source URL: https://www.ecb.europa.eu//press/stats/cci/html/ecb.cci261126~bd9267f05a.en.html,02b675e5967942db,2026-12-14 14:44:12.401675+00:00
-eurozone,ECB,official,2026-11-26,Monetary developments in the euro area: October 2026,Source URL: https://www.ecb.europa.eu//press/stats/md/html/ecb.md2610~4bad1d63b5.en.html,0a6d0c417546829b,2026-12-14 14:44:12.401506+00:00
+eurozone,ECB,official,2026-11-26,Meeting of 28-29 October 2026,Source URL: https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html,027b668855bcafe9,2026-12-15 19:46:12.050307+00:00
+eurozone,ECB,official,2026-11-26,Climate change indicators: November 2026,Source URL: https://www.ecb.europa.eu//press/stats/cci/html/ecb.cci261126~bd9267f05a.en.html,02b675e5967942db,2026-12-15 19:46:12.050773+00:00
+eurozone,ECB,official,2026-11-26,Monetary developments in the euro area: October 2026,Source URL: https://www.ecb.europa.eu//press/stats/md/html/ecb.md2610~4bad1d63b5.en.html,0a6d0c417546829b,2026-12-15 19:46:12.050556+00:00
 eurozone,BIS,institution,2026-11-26,Europe and China - a changing relationship in a changing world,"Keynote speech by Dr Sabine Mauderer, First Deputy Governor of the Deutsche Bundesbank, at the 12th China Day, organised by dfv Euro Finance Group GmbH, Frankfurt am Main, 16 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",40786669c7988936,2026-12-14 14:44:12.398557+00:00
@@ -659,44 +659,46 @@ eurozone,BIS,institution,2026-11-30,"Experience in central bank management durin
 Source URL: https://www.bis.org/speeches/20261208-experience-central-bank-management-during-wartime-context-economic-and-financial-ties-spillovers-and-global-shocks",cce8afd7d5e78c2b,2026-12-14 14:44:12.398384+00:00
 eurozone,ECB,official,2026-11-30,Piero Cipollone: Interview with The Asian Banker,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html,f707f11d654b7344,2026-12-09 11:52:16.921502+00:00
 eurozone,ECB,official,2026-12-01,Piero Cipollone: Interview with The Banker,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html,6fd0e353ce6f5b86,2026-12-14 14:44:12.400663+00:00
-eurozone,ECB,official,2026-12-02,Euro area bank interest rate statistics: October 2026,Source URL: https://www.ecb.europa.eu//press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html,269f78f7940333a2,2026-12-14 14:44:12.401123+00:00
-eurozone,ECB,official,2026-12-02,ECB publishes new digital euro progress report,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html,592b8df5743c1c72,2026-12-14 14:44:12.400317+00:00
-eurozone,ECB,official,2026-12-02,Boris Vujčić: Effective macroprudential policy in an uncertain world,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html,75af5233c608e85e,2026-12-14 14:44:12.399771+00:00
-eurozone,ECB,official,2026-12-02,Christine Lagarde: Why financial literacy matters for Europe’s future,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html,aa61d17fd5d46e4e,2026-12-14 14:44:12.400495+00:00
-eurozone,ECB,official,2026-12-02,Philip R. Lane: The euro yield curve: 2026 versus 2019,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html,d9269ffc75a7b3b7,2026-12-14 14:44:12.400103+00:00
-eurozone,ECB,official,2026-12-02,Philip R. Lane: Interview with Die Zeit,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html,ec7685744d3ddc03,2026-12-14 14:44:12.399937+00:00
+eurozone,ECB,official,2026-12-02,Euro area bank interest rate statistics: October 2026,Source URL: https://www.ecb.europa.eu//press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html,269f78f7940333a2,2026-12-15 19:46:12.050080+00:00
+eurozone,ECB,official,2026-12-02,ECB publishes new digital euro progress report,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html,592b8df5743c1c72,2026-12-15 19:46:12.049551+00:00
+eurozone,ECB,official,2026-12-02,Boris Vujčić: Effective macroprudential policy in an uncertain world,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html,75af5233c608e85e,2026-12-15 19:46:12.048871+00:00
+eurozone,ECB,official,2026-12-02,Christine Lagarde: Why financial literacy matters for Europe’s future,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html,aa61d17fd5d46e4e,2026-12-15 19:46:12.049770+00:00
+eurozone,ECB,official,2026-12-02,Philip R. Lane: The euro yield curve: 2026 versus 2019,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html,d9269ffc75a7b3b7,2026-12-15 19:46:12.049301+00:00
+eurozone,ECB,official,2026-12-02,Philip R. Lane: Interview with Die Zeit,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html,ec7685744d3ddc03,2026-12-15 19:46:12.049084+00:00
 eurozone,BIS,institution,2026-12-03,Funded pensions - a game changer for society,"Guest lecture by Dr Sabine Mauderer, First Deputy Governor of the Deutsche Bundesbank, at the Centre for Central Banking, Frankfurt School of Finance & Management, Frankfurt am Main, 25 November 2026.
 
-Source URL: https://www.bis.org/speeches/20261203-funded-pensions-game-changer-society",c9ad82f9bd7ae1f0,2026-12-14 14:44:12.398204+00:00
-eurozone,ECB,official,2026-12-04,Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs),Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf,099eed496c09129a,2026-12-14 14:44:12.399422+00:00
-eurozone,ECB,official,2026-12-04,Boris Vujčić: The AI opportunity for the euro area and the ECB,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html,d0e46bf812448541,2026-12-14 14:44:12.399600+00:00
-eurozone,ECB,official,2026-12-08,Philip R. Lane: Interview with Le Monde,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html,082c8cdde24e5b3f,2026-12-14 14:44:12.399221+00:00
+Source URL: https://www.bis.org/speeches/20261203-funded-pensions-game-changer-society",c9ad82f9bd7ae1f0,2026-12-15 19:46:12.046901+00:00
+eurozone,ECB,official,2026-12-04,Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs),Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf,099eed496c09129a,2026-12-15 19:46:12.048422+00:00
+eurozone,ECB,official,2026-12-04,Boris Vujčić: The AI opportunity for the euro area and the ECB,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html,d0e46bf812448541,2026-12-15 19:46:12.048651+00:00
+eurozone,ECB,official,2026-12-08,Philip R. Lane: Interview with Le Monde,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html,082c8cdde24e5b3f,2026-12-15 19:46:12.048168+00:00
 eurozone,BIS,institution,2026-12-08,Hearing of the Committee on Economic and Monetary Affairs of the European Parliament,"Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.
 
-Source URL: https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",c8765509b3cf32a1,2026-12-14 14:44:12.398014+00:00
-eurozone,ECB,official,2026-12-09,Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html,ca17fff52c71269e,2026-12-14 14:44:12.399005+00:00
+Source URL: https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",c8765509b3cf32a1,2026-12-15 19:46:12.046679+00:00
+eurozone,ECB,official,2026-12-09,Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography,Source URL: https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html,ca17fff52c71269e,2026-12-15 19:46:12.047954+00:00
 eurozone,BIS,institution,2026-12-10,Third-party risk in the digital age - lessons learned from DORA and future challenges,"Speech by Mr Denis Beau, First Deputy Governor of the Bank of France and Delegated Chairman of the Prudential Supervision and Resolution Authority (ACPR), at the European Supervisory Authorities Joint Conference “The first two years of DORA oversight”, Paris, 2 December 2026.
 
-Source URL: https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges",0e2469be2945f4f9,2026-12-14 14:44:12.397840+00:00
+Source URL: https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges",0e2469be2945f4f9,2026-12-15 19:46:12.045938+00:00
 eurozone,BIS,institution,2026-12-10,"Artificial Intelligence - opportunity, trust and digital sovereignty","Keynote address by Mr Denis Beau, First Deputy Governor of the Bank of France, at the Central Bank Data Collaboration Group Annual Conference, Paris, 1 December 2026.
 
-Source URL: https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty",83ed9f3a228de422,2026-12-14 14:44:12.397487+00:00
-eurozone,ECB,official,2026-12-10,Frank Elderson: Interview with Milano Finanza,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html,d8a8eb1cc8ee524e,2026-12-14 14:44:12.398825+00:00
+Source URL: https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty",83ed9f3a228de422,2026-12-15 19:46:12.046438+00:00
+eurozone,ECB,official,2026-12-10,Frank Elderson: Interview with Milano Finanza,Source URL: https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html,d8a8eb1cc8ee524e,2026-12-15 19:46:12.047735+00:00
 eurozone,BIS,institution,2026-12-10,Effective macroprudential policy in an uncertain world,"Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the ECB Conference on Financial Stability and Macroprudential Policy 2026, Frankfurt am Main, 2 December 2026.
 
-Source URL: https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",e1d7bf86990253ec,2026-12-14 14:44:12.397303+00:00
+Source URL: https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",e1d7bf86990253ec,2026-12-15 19:46:12.046165+00:00
 eurozone,BIS,institution,2026-12-10,Why financial literacy matters for Europe’s future,"Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at EMERGE Europe 2026, hosted by the Financial Health Network, Amsterdam, 2 December 2026.
 
-Source URL: https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",e90eda6aa5d49cc7,2026-12-14 14:44:12.397663+00:00
+Source URL: https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",e90eda6aa5d49cc7,2026-12-15 19:46:12.045703+00:00
 eurozone,BIS,institution,2026-12-11,The AI opportunity for the euro area and the European Central Bank,"Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Adopt AI International Summit, Paris, 4 December 2026.
 
-Source URL: https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank",04957c46344980fd,2026-12-14 14:44:12.397083+00:00
+Source URL: https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank",04957c46344980fd,2026-12-15 19:46:12.044886+00:00
 eurozone,BIS,institution,2026-12-11,Closing remarks - “The quantum transition”,"Closing remarks by Mr Denis Beau, First Deputy Governor of the Bank of France and Delegated Chairman of the Prudential Supervision and Resolution Authority (ACPR), at the “The quantum transition”, Paris, 27 November 2026.
 
-Source URL: https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition",1f5350f3b31a78c5,2026-12-14 14:44:12.396685+00:00
+Source URL: https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition",1f5350f3b31a78c5,2026-12-15 19:46:12.045154+00:00
 eurozone,BIS,institution,2026-12-11,Innovation in payments and finance,"Speech by Mr Denis Beau, First Deputy Governor of the Bank of France at ENSICAEN (École nationale supérieure d'ingénieurs de Caen), Caen, 27 November 2026.
 
-Source URL: https://www.bis.org/speeches/20261211-innovation-payments-and-finance",9a98ddfe5cc65f28,2026-12-14 14:44:12.396893+00:00
+Source URL: https://www.bis.org/speeches/20261211-innovation-payments-and-finance",9a98ddfe5cc65f28,2026-12-15 19:46:12.045447+00:00
+eurozone,ECB,official,2026-12-14,ECB selects design for new euro banknotes,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html,89f5d1c03ed24a30,2026-12-15 19:46:12.047249+00:00
+eurozone,ECB,official,2026-12-14,ECB adopts opinions on appointment of its future President and two Executive Board members,Source URL: https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html,f5ff8b43af8d8a6a,2026-12-15 19:46:12.047508+00:00
 us,Federal Reserve,official,2025-12-10,Federal Reserve issues FOMC statement,"Federal Reserve issues FOMC statement
 
 Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",0576f444e0dc2b5c,2026-04-14 03:51:17.857302+00:00
@@ -1116,13 +1118,13 @@ us,BIS,institution,2026-09-15,Central banks on-chain,"Speech by Ms Isabel Schnab
 Source URL: https://www.bis.org/speeches/20260915-central-banks-on-chain",51a5e9fcec063829,2026-09-29 06:03:53.302330+00:00
 us,Federal Reserve,official,2026-09-16,Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting,"Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",39b101e03d02e5e6,2026-12-14 14:44:11.176406+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",39b101e03d02e5e6,2026-12-15 19:46:09.868856+00:00
 us,BIS,institution,2026-09-16,The economic outlook and some comments on my policy communication,"Speech by Mr Christopher J Waller, Member of the Board of Governors of the Federal Reserve System, at Reuters NEXT Newsmaker Interview, Washington DC, 3 September 2026.
 
 Source URL: https://www.bis.org/speeches/20260916-economic-outlook-and-some-comments-my-policy-communication",532e58d9bc75f8a1,2026-10-04 06:13:46.692464+00:00
 us,Federal Reserve,official,2026-09-16,Federal Reserve issues FOMC statement,"Federal Reserve issues FOMC statement
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",fc2f0cdb9cabcdc2,2026-12-14 14:44:11.176226+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",fc2f0cdb9cabcdc2,2026-12-15 19:46:09.868630+00:00
 us,Federal Reserve,official,2026-09-18,"Bowman, Initial Findings from Independent Review of Silicon Valley Bank","Speech At the Luncheon of the Lord Mayor City of London at Mansion House, London, United Kingdom
 
 Source URL: https://www.federalreserve.gov/newsevents/speech/bowman20260918b.htm",248b4bdfa38c396b,2026-10-06 06:43:59.602887+00:00
@@ -1188,7 +1190,7 @@ us,BIS,institution,2026-10-07,Modernizing financial regulation - initial observa
 Source URL: https://www.bis.org/speeches/20261007-modernizing-financial-regulation-initial-observations-eslr",54676dc92f2a3759,2026-10-21 05:10:03.706912+00:00
 us,Federal Reserve,official,2026-10-07,"Minutes of the Federal Open Market Committee, September 15-16, 2026","Minutes of the Federal Open Market Committee, September 15-16, 2026
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",879fff97be3c9ca2,2026-12-14 14:44:11.176030+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",879fff97be3c9ca2,2026-12-15 19:46:09.868396+00:00
 us,BIS,institution,2026-10-07,The US economy and monetary policy,"Speech by Mr Philip N Jefferson, Vice Chair of the Board of Governors of the Federal Reserve System, at the Darden School of Business, University of Virginia, Charlottesville, Virginia, 1 October 2026.
 
 Source URL: https://www.bis.org/speeches/20261007-us-economy-and-monetary-policy",be589984083297e1,2026-10-20 05:09:08.295029+00:00
@@ -1203,7 +1205,7 @@ us,BIS,institution,2026-10-13,Modernizing the regulatory and supervisory landsca
 Source URL: https://www.bis.org/speeches/20261013-modernizing-regulatory-and-supervisory-landscape",2107062b5ab65cfe,2026-10-27 05:25:15.937735+00:00
 us,Federal Reserve,official,2026-10-13,"Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026","Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",2d08b8e5bc5f952b,2026-12-14 14:44:11.175862+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",2d08b8e5bc5f952b,2026-12-15 19:46:09.868150+00:00
 us,BIS,institution,2026-10-13,The signaling value of the summary of economic projections,"Speech by Mr Christopher J Waller, Member of the Board of Governors of the Federal Reserve System, at the Istanbul Economic Forum, organised by the Central Bank of the Republic of Türkiye, Istanbul, 8 October 2026.
 
 Source URL: https://www.bis.org/speeches/20261013-signaling-value-summary-economic-projections",e7ba4e9e3d33738d,2026-10-27 05:25:15.937516+00:00
@@ -1215,7 +1217,7 @@ us,BIS,institution,2026-10-19,Supervisory modernisation after Silicon Valley Ban
 Source URL: https://www.bis.org/speeches/20261019-supervisory-modernisation-after-silicon-valley-bank",5f3e26f68d131a10,2026-11-02 06:38:31.161565+00:00
 us,Federal Reserve,official,2026-10-28,Federal Reserve issues FOMC statement,"Federal Reserve issues FOMC statement
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",010018f802bd2a86,2026-12-14 14:44:11.175687+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",010018f802bd2a86,2026-12-15 19:46:09.867930+00:00
 us,BIS,institution,2026-11-02,AI adoption in Europe,"Keynote speech by Philip R Lane, Member of the Executive Board of the European Central Bank, at the Federal Reserve Bank of San Francisco Economic Research Symposium on “AI and the economy”, San Francisco, 30 October 2026.
 
 Source URL: https://www.bis.org/speeches/20261102-ai-adoption-europe",246a12ae25548720,2026-11-19 07:47:24.283362+00:00
@@ -1233,52 +1235,52 @@ us,BIS,institution,2026-11-12,The US economy and considerations for monetary pol
 Source URL: https://www.bis.org/speeches/20261112-us-economy-and-considerations-monetary-policy",19e342f2a84ce154,2026-12-08 11:10:01.208444+00:00
 us,Federal Reserve,official,2026-11-12,"Barr, American Inequality and the Future of AI","Speech At Yale University, New Haven, Connecticut
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",1e303c51407a47f7,2026-12-14 14:44:11.178409+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",1e303c51407a47f7,2026-12-15 19:46:09.871770+00:00
 us,BIS,institution,2026-11-12,The economic outlook and some thoughts on labor market dynamism,"Speech by Mr Christopher J Waller, Member of the Board of Governors of the Federal Reserve System, at the Bank of England Watchers Conference, hosted by King’s Business School and Money, Macro and Finance Society, London, 10 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261112-economic-outlook-and-some-thoughts-labor-market-dynamism",23c12ee40853d80b,2026-12-09 11:52:14.894849+00:00
 us,Federal Reserve,official,2026-11-12,Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027,"Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",b3846df890781291,2026-12-14 14:44:11.175518+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",b3846df890781291,2026-12-15 19:46:09.867705+00:00
 us,Federal Reserve,official,2026-11-14,"Jefferson, New Technology, Old Questions: Productivity Puzzles  and the Macroeconomy","Speech At the University of California, San Diego Economic Roundtable, San Diego, California
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",84d3049a6c7f9e51,2026-12-14 14:44:11.178238+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",84d3049a6c7f9e51,2026-12-15 19:46:09.871538+00:00
 us,Federal Reserve,official,2026-11-16,"Barr, Some Potential Financial Stability Implications of Artificial Intelligence","Speech At the Seventh Annual Association for Computing Machinery International Conference on Artificial Intelligence in Finance, Milan, Italy
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",8f45c3fed356eb3d,2026-12-14 14:44:11.178053+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",8f45c3fed356eb3d,2026-12-15 19:46:09.871259+00:00
 us,Federal Reserve,official,2026-11-16,"Warsh, Opening Remarks","Speech At the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",95ffd4cb8317f97e,2026-12-14 14:44:11.177886+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",95ffd4cb8317f97e,2026-12-15 19:46:09.871045+00:00
 us,Federal Reserve,official,2026-11-17,"Waller, Considerations at the Intersection of Payments and Tokenized Markets","Speech At âNavigating the Future of Banking and Payments,â The Clearing House Annual Conference 2026, New York, New York
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",a006b89c97f7e501,2026-12-14 14:44:11.177715+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",a006b89c97f7e501,2026-12-15 19:46:09.870827+00:00
 us,Federal Reserve,official,2026-11-18,"Minutes of the Federal Open Market Committee, October 27-28, 2026","Minutes of the Federal Open Market Committee, October 27-28, 2026
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",3d67e56c7549893e,2026-12-14 14:44:11.175349+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",3d67e56c7549893e,2026-12-15 19:46:09.867471+00:00
 us,Federal Reserve,official,2026-11-18,"Barr, Investing in Americaâs Underserved Communities","Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",aa52ae83b155bd08,2026-12-14 14:44:11.177541+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",aa52ae83b155bd08,2026-12-15 19:46:09.870607+00:00
 us,BIS,institution,2026-11-19,Some potential financial stability implications of Artificial Intelligence,"Speech by Mr Michael S Barr, Member of the Board of Governors of the Federal Reserve System, at the Seventh Annual Association for Computing Machinery International Conference on “Artificial Intelligence in finance”, Milan, 16 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261119-some-potential-financial-stability-implications-artificial-intelligence",23c1c44d40086998,2026-12-10 14:45:21.864351+00:00
 us,Federal Reserve,official,2026-11-19,"Jefferson, Monetary Policy amid Frequent and Complex Shocks","Speech At the International Monetary Fund and Central Bank of Brazil Conference âA Quarter Century of Inflation Targeting in Latin America: Progress, Challenges, and the Road Ahead,â Brasília, Brazil
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",4401f50977640cf9,2026-12-14 14:44:11.177375+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",4401f50977640cf9,2026-12-15 19:46:09.870380+00:00
 us,BIS,institution,2026-11-19,"New technology, old questions: productivity puzzles and the macroeconomy","Speech by Mr Philip N Jefferson, Vice Chair of the Board of Governors of the Federal Reserve System, at the University of California, San Diego Economic Roundtable, San Diego, California, 13 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261119-new-technology-old-questions-productivity-puzzles-and-macroeconomy",f87f9cc26d341076,2026-12-10 14:45:21.864228+00:00
 us,Federal Reserve,official,2026-11-20,"Waller, Opening Remarks","Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C.
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",0e4fe5f5a7e33770,2026-12-14 14:44:11.177198+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",0e4fe5f5a7e33770,2026-12-15 19:46:09.870136+00:00
 us,Federal Reserve,official,2026-11-20,"Cook, The U.S. Economy in Global Context","Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",8010c07f912c64f9,2026-12-14 14:44:11.177012+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",8010c07f912c64f9,2026-12-15 19:46:09.869918+00:00
 us,Federal Reserve,official,2026-11-24,"Minutes of the Board's discount rate meetings on October 19 and October 28, 2026","Minutes of the Board's discount rate meetings on October 19 and October 28, 2026
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",6af1e2a66559324b,2026-12-14 14:44:11.175166+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",6af1e2a66559324b,2026-12-15 19:46:09.867204+00:00
 us,Federal Reserve,official,2026-11-25,"Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas","Speech At the ASBAâBCBSâFSI High-Level Meeting for the Americas on Banking Supervision, Brasília, Brazil (via pre-recorded video)
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",24d1bb908b021cf8,2026-12-14 14:44:11.176841+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",24d1bb908b021cf8,2026-12-15 19:46:09.869693+00:00
 us,BIS,institution,2026-11-26,Opening remarks - Productivity and Jobs Task Force Conference,"Speech by Mr Kevin Warsh, Chair of the Board of Governors of the Federal Reserve System, at the Productivity and Jobs Task Force Conference, hosted by the Federal Reserve Board and the Federal Reserve Bank of San Francisco, San Francisco, California, 16 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261126-opening-remarks-productivity-and-jobs-task-force-conference",1c9b7a025ec4a41e,2026-12-14 14:44:11.174169+00:00
@@ -1293,22 +1295,28 @@ us,BIS,institution,2026-11-26,Investing in America’s underserved communities,"
 Source URL: https://www.bis.org/speeches/20261126-investing-americas-underserved-communities",a38738529aec0006,2026-12-14 14:44:11.173977+00:00
 us,BIS,institution,2026-12-03,Modernizing banking supervision - a shared agenda for the Americas,"Speech (via pre-recorded video) by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Association of Supervisors of Banks of the Americas (ASBA)-Basel Committee on Banking Supervision (BCBS)-Financial Stability Institute (FSI) High-Level Meeting for the Americas on Banking Supervision, hosted by the Central Bank of Brazil, Brasília, 25 November 2026.
 
-Source URL: https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas",0b05423acb932977,2026-12-14 14:44:11.173795+00:00
+Source URL: https://www.bis.org/speeches/20261203-modernizing-banking-supervision-shared-agenda-americas",0b05423acb932977,2026-12-15 19:46:09.866401+00:00
 us,BIS,institution,2026-12-03,The economic mixdown,"Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of New York, at the University of Mount Saint Vincent, New York City, 23 November 2026.
 
-Source URL: https://www.bis.org/speeches/20261203-economic-mixdown",11119e05b6b74b53,2026-12-14 14:44:11.173613+00:00
+Source URL: https://www.bis.org/speeches/20261203-economic-mixdown",11119e05b6b74b53,2026-12-15 19:46:09.866139+00:00
 us,BIS,institution,2026-12-03,The US economy in global context,"Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the XXIX Annual Conference of the Central Bank of Chile, Santiago de Chile, 20 November 2026.
 
 Source URL: https://www.bis.org/speeches/20261203-us-economy-global-context",7e0be35a1cdf81b8,2026-12-14 14:44:11.173423+00:00
 us,BIS,institution,2026-12-08,Supervision and regulation,"Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, before the Committee on Financial Services, US House of Representatives, Washington DC, 1 December 2026.
 
-Source URL: https://www.bis.org/speeches/20261208-supervision-and-regulation",a94d3b35cb9c7b5f,2026-12-14 14:44:11.173200+00:00
+Source URL: https://www.bis.org/speeches/20261208-supervision-and-regulation",a94d3b35cb9c7b5f,2026-12-15 19:46:09.865891+00:00
 us,Federal Reserve,official,2026-12-09,Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting,"Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",5bf3d7e5d4992699,2026-12-14 14:44:11.174978+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",5bf3d7e5d4992699,2026-12-15 19:46:09.866972+00:00
 us,Federal Reserve,official,2026-12-09,Federal Reserve issues FOMC statement,"Federal Reserve issues FOMC statement
 
-Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",7868f4db9da8c9ce,2026-12-14 14:44:11.174800+00:00
+Source URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",7868f4db9da8c9ce,2026-12-15 19:46:09.866734+00:00
 us,Federal Reserve,official,2026-12-11,"Cook, Continuous Improvement in Financial Stability Analysis","Speech At the New York Association for Business Economics, New York, New York
 
-Source URL: https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",60d3af1011f900cc,2026-12-14 14:44:11.176666+00:00
+Source URL: https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",60d3af1011f900cc,2026-12-15 19:46:09.869460+00:00
+us,Federal Reserve,official,2026-12-15,"Bowman, Introductory Remarks","Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)
+
+Source URL: https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",931ddaac534828ce,2026-12-15 19:46:09.869190+00:00
+us,BIS,institution,2026-12-15,Continuous improvement in financial stability analysis,"Speech by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the New York Association for Business Economics, New York City, 11 December 2026.
+
+Source URL: https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",b485da6824aa8039,2026-12-15 19:46:09.865617+00:00
