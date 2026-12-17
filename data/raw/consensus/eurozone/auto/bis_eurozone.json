@@ -3,13 +3,6 @@
     "source_name": "BIS",
     "source_type": "institution",
     "date": "2026-12-11",
-    "title": "The AI opportunity for the euro area and the European Central Bank",
-    "body": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Adopt AI International Summit, Paris, 4 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank"
-  },
-  {
-    "source_name": "BIS",
-    "source_type": "institution",
-    "date": "2026-12-11",
     "title": "Closing remarks - “The quantum transition”",
     "body": "Closing remarks by Mr Denis Beau, First Deputy Governor of the Bank of France and Delegated Chairman of the Prudential Supervision and Resolution Authority (ACPR), at the “The quantum transition”, Paris, 27 November 2026.\n\nSource URL: https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition"
   },
@@ -23,16 +16,9 @@
   {
     "source_name": "BIS",
     "source_type": "institution",
-    "date": "2026-12-10",
-    "title": "Why financial literacy matters for Europe’s future",
-    "body": "Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at EMERGE Europe 2026, hosted by the Financial Health Network, Amsterdam, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future"
-  },
-  {
-    "source_name": "BIS",
-    "source_type": "institution",
-    "date": "2026-12-10",
-    "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
-    "body": "Speech by Mr Denis Beau, First Deputy Governor of the Bank of France and Delegated Chairman of the Prudential Supervision and Resolution Authority (ACPR), at the European Supervisory Authorities Joint Conference “The first two years of DORA oversight”, Paris, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges"
+    "date": "2026-12-11",
+    "title": "The AI opportunity for the euro area and the European Central Bank",
+    "body": "Speech by Mr Boris Vujčić, Vice-President of the European Central Bank, at the Adopt AI International Summit, Paris, 4 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank"
   },
   {
     "source_name": "BIS",
@@ -51,15 +37,22 @@
   {
     "source_name": "BIS",
     "source_type": "institution",
-    "date": "2026-12-08",
-    "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "body": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.\n\nSource URL: https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament"
+    "date": "2026-12-10",
+    "title": "Why financial literacy matters for Europe’s future",
+    "body": "Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at EMERGE Europe 2026, hosted by the Financial Health Network, Amsterdam, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future"
   },
   {
     "source_name": "BIS",
     "source_type": "institution",
-    "date": "2026-12-03",
-    "title": "Funded pensions - a game changer for society",
-    "body": "Guest lecture by Dr Sabine Mauderer, First Deputy Governor of the Deutsche Bundesbank, at the Centre for Central Banking, Frankfurt School of Finance & Management, Frankfurt am Main, 25 November 2026.\n\nSource URL: https://www.bis.org/speeches/20261203-funded-pensions-game-changer-society"
+    "date": "2026-12-10",
+    "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
+    "body": "Speech by Mr Denis Beau, First Deputy Governor of the Bank of France and Delegated Chairman of the Prudential Supervision and Resolution Authority (ACPR), at the European Supervisory Authorities Joint Conference “The first two years of DORA oversight”, Paris, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges"
+  },
+  {
+    "source_name": "BIS",
+    "source_type": "institution",
+    "date": "2026-12-08",
+    "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+    "body": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.\n\nSource URL: https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament"
   }
 ]
