@@ -45,20 +45,6 @@
     "source_name": "BIS",
     "source_type": "institution",
     "date": "2026-12-10",
-    "title": "Artificial Intelligence - opportunity, trust and digital sovereignty",
-    "body": "Keynote address by Mr Denis Beau, First Deputy Governor of the Bank of France, at the Central Bank Data Collaboration Group Annual Conference, Paris, 1 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty"
-  },
-  {
-    "source_name": "BIS",
-    "source_type": "institution",
-    "date": "2026-12-10",
-    "title": "Why financial literacy matters for Europe’s future",
-    "body": "Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at EMERGE Europe 2026, hosted by the Financial Health Network, Amsterdam, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future"
-  },
-  {
-    "source_name": "BIS",
-    "source_type": "institution",
-    "date": "2026-12-10",
     "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
     "body": "Speech by Mr Denis Beau, First Deputy Governor of the Bank of France and Delegated Chairman of the Prudential Supervision and Resolution Authority (ACPR), at the European Supervisory Authorities Joint Conference “The first two years of DORA oversight”, Paris, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges"
   },
@@ -72,15 +58,22 @@
   {
     "source_name": "BIS",
     "source_type": "institution",
-    "date": "2026-12-09",
-    "title": "When the policy mix meets supply shocks",
-    "body": "Speech by Ms Agnès Bénassy-Quéré, Second Deputy Governor of the Bank of France, at the Belgium National Bank, Brussels, 9 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261209-when-policy-mix-meets-supply-shocks"
+    "date": "2026-12-10",
+    "title": "Artificial Intelligence - opportunity, trust and digital sovereignty",
+    "body": "Keynote address by Mr Denis Beau, First Deputy Governor of the Bank of France, at the Central Bank Data Collaboration Group Annual Conference, Paris, 1 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty"
   },
   {
     "source_name": "BIS",
     "source_type": "institution",
-    "date": "2026-12-08",
-    "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "body": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.\n\nSource URL: https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament"
+    "date": "2026-12-10",
+    "title": "Why financial literacy matters for Europe’s future",
+    "body": "Keynote speech by Ms Christine Lagarde, President of the European Central Bank, at EMERGE Europe 2026, hosted by the Financial Health Network, Amsterdam, 2 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future"
+  },
+  {
+    "source_name": "BIS",
+    "source_type": "institution",
+    "date": "2026-12-09",
+    "title": "When the policy mix meets supply shocks",
+    "body": "Speech by Ms Agnès Bénassy-Quéré, Second Deputy Governor of the Bank of France, at the Belgium National Bank, Brussels, 9 December 2026.\n\nSource URL: https://www.bis.org/speeches/20261209-when-policy-mix-meets-supply-shocks"
   }
 ]
